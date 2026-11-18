@@ -240,7 +240,7 @@ go env -w GOPROXY=https://go.repo.openharmony.cn/artifactory/openharmony-go
 | imaging | v1.6.2 | github.com/disintegration/imaging | 官方源 |
 | json-patch | v0.5.2 | github.com/evanphx/json-patch | 官方源 |
 | keycard-go | v0.3.3 | github.com/status-im/keycard-go | 官方源 |
-| kingpin.v2 | v2.4.0 | github.com/alecthomas/kingpin/v2 | 官方源 |
+| kingpin.v2 | v2.4.0 | gopkg.in/alecthomas/kingpin.v2 | 官方源 |
 | kong | v1.16.1 | github.com/alecthomas/kong | 官方源 |
 | locales | v0.14.2 | github.com/go-playground/locales | 官方源 |
 | Masterminds-semver | v1.5.0 | github.com/Masterminds/semver | 官方源 |
@@ -288,7 +288,7 @@ go env -w GOPROXY=https://go.repo.openharmony.cn/artifactory/openharmony-go
 | cosmos-db | v1.1.3 | github.com/cosmos/cosmos-db | 官方源 |
 | cosmossdk.io-log | v1.6.1 | cosmossdk.io/log | 官方源 |
 | datatypes | v1.2.7 | gorm.io/datatypes | 官方源 |
-| deepcopy | v0.0.0-20170929034955-c48cc78d4826 | github.com/mitchellh/deepcopy | 官方源 |
+| deepcopy | v0.0.0-20170929034955-c48cc78d4826 | github.com/mohae/deepcopy | 官方源 |
 | defaults | v1.11.0 | github.com/creasty/defaults | 官方源 |
 | caarlos0-env | v11.4.1 | github.com/caarlos0/env/v11 | 官方源 |
 | env | v6.10.1 | github.com/caarlos0/env/v6 | 官方源 |
