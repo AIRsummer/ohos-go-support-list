@@ -231,7 +231,8 @@ type Index struct {
 	Categories  []CategoryStat `json:"categories"`
 }
 
-var versionRe = regexp.MustCompile(`^v\d+(\.\d+)*(\.\d+)?([-+~][0-9A-Za-z.-]+)*$|^v\d+\.\d+\.\d+-\d{14}-[0-9a-f]+$`)
+// 2026-12-16: 允许无 v 前缀的仓库 tag（checksec 3.0.2 / kurtosis 1.16.6 型，官方源(克隆) 行）
+var versionRe = regexp.MustCompile(`^v?\d+(\.\d+)*(\.\d+)?([-+~][0-9A-Za-z.-]+)*$|^v\d+\.\d+\.\d+-\d{14}-[0-9a-f]+$`)
 
 func main() {
 	root := "."

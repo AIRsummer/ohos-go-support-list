@@ -63,7 +63,7 @@ go env -w GOPROXY=https://go.repo.openharmony.cn/artifactory/openharmony-go
 | pp | v3.0.1+incompatible | github.com/k0kubun/pp | 官方源 |
 | golog | v0.1.11 | github.com/kataras/golog | 官方源 |
 | pio | v0.0.13 | github.com/kataras/pio | 官方源 |
-| kurtosis | v1.16.6 | github.com/kurtosis-tech/kurtosis/cli/cli | 官方源 |
+| kurtosis | 1.16.6 | github.com/kurtosis-tech/kurtosis | 官方源 |
 | lark-cli | v0.0.0-20260827093822-0d5334a0cdfd | github.com/larksuite/cli | 制品仓 |
 | promptui | v0.3.2 | github.com/manifoldco/promptui | 官方源 |
 | httprouter | v0.0.0-20250703024700-6012c31a4f50 | github.com/mashiro01/httprouter | 官方源 |
@@ -86,7 +86,7 @@ go env -w GOPROXY=https://go.repo.openharmony.cn/artifactory/openharmony-go
 | go.uuid | v1.2.1-0.20181028125025-b2ce2384e17b | github.com/satori/go.uuid | 官方源 |
 | goftp | v0.0.0-20200609142545-aa2de14babf4 | github.com/secsy/goftp | 官方源 |
 | sarama | v1.24.0 | github.com/Shopify/sarama | 官方源 |
-| checksec | v3.0.2 | github.com/slimm609/checksec | 官方源 |
+| checksec | 3.0.2 | github.com/slimm609/checksec | 官方源 |
 | weighted | v0.0.0-20230419055410-36b780e40a7a | github.com/smallnest/weighted | 官方源 |
 | sag | v0.2.2 | github.com/steipete/sag | 制品仓 |
 | bd | v0.49.1 | github.com/steveyegge/beads | 官方源 |
@@ -126,7 +126,7 @@ go env -w GOPROXY=https://go.repo.openharmony.cn/artifactory/openharmony-go
 | yaml.v3 | v3.0.1 | gopkg.in/yaml.v3 | 官方源 |
 | gorm | v1.31.2 | gorm.io/gorm | 官方源 |
 | go-pkcs12 | v0.2.0 | software.sslmate.com/src/go-pkcs12 | 官方源 |
-| cf | v8.14.1 | code.cloudfoundry.org/cli | 官方源 |
+| cf | v8.17.0 | code.cloudfoundry.org/cli/v8 | 官方源 |
 | argocd | v3.0.12 | github.com/argoproj/argo-cd/v3 | 制品仓 |
 | filepath-securejoin | v0.4.1 | github.com/cyphar/filepath-securejoin | 制品仓 |
 | task | v3.46.4 | github.com/go-task/task/v3 | 官方源 |
